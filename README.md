@@ -32,12 +32,3 @@ flutter run
 ## Screenshots
 
 Screenshots to be added.
-
-## Known limitations
-
-- The catalogue is hardcoded: exactly 6 products (Mac $1199, iPhone $999, Smart Watch $129.99, Lenovo laptop $896.40, AirPods $399.99, Headset $255), and all descriptions are lorem ipsum.
-- `dio` is in the pubspec, but no API or network call was verified in the files reviewed. This README does not claim a live backend.
-- No cart, checkout, or authentication behaviour was verified. Files named `login.dart`, `sign_up.dart`, `Search.dart`, `Description.dart`, `details.dart`, and `splash_screen.dart` exist by name only.
-- The old SDK constraint likely needs migration before the app will run on a modern toolchain.
-- The `asset/` folder contains only `Logo.png`.
-- The only test in the repo is `widget_test.dart`; its contents were not reviewed.
